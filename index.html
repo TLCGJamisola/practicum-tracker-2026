@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practicum Progress Tracker · The Lewis College</title>
+  <meta name="description" content="Check your practicum requirements status — The Lewis College, Sorsogon City.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead__inner">
+      <img src="assets/tlc-logo.png" alt="The Lewis College seal" class="masthead__logo" width="88" height="88">
+      <div>
+        <p class="masthead__kicker">The Lewis College · Sorsogon City</p>
+        <h1 class="masthead__title">Practicum Progress Tracker</h1>
+        <p class="masthead__sub">OJT requirements at a glance</p>
+      </div>
+    </div>
+    <div class="masthead__rule" aria-hidden="true"></div>
+  </header>
+
+  <main class="wrap">
+    <section aria-labelledby="overview-h">
+      <div class="section-head">
+        <h2 id="overview-h">Overview</h2>
+        <p class="stamp" id="stamp"></p>
+      </div>
+      <div class="stats" id="stats" aria-live="polite">
+        <!-- filled by app.js -->
+      </div>
+    </section>
+
+    <section class="finder" aria-labelledby="finder-h">
+      <h2 id="finder-h">Check your status</h2>
+      <p class="hint">Type part of your name — surname or first name works.</p>
+      <div class="search">
+        <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="e.g. Dela Cruz or Juan" autocomplete="off" aria-label="Search your name" disabled>
+      </div>
+
+      <div class="finder__body">
+        <ul class="results" id="results" role="listbox" aria-label="Matching students"></ul>
+        <article class="detail" id="detail" hidden tabindex="-1" aria-live="polite"></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Records are updated by the OJT Coordinator. If something looks wrong, email <a href="mailto:giljamisolajr@thelewiscollege.edu.ph">giljamisolajr@thelewiscollege.edu.ph</a></p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
